@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conecta Regional — Marketplace Corporativo B2B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="logo" href="#" onclick="showPage('home');return false;">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <span class="logo-text">Conecta<span>Regional</span></span>
+      </a>
+      <div class="nav-links">
+        <button class="nav-link active" onclick="showPage('home')">Início</button>
+        <button class="nav-link" onclick="showPage('marketplace')">Marketplace</button>
+        <button class="nav-link" onclick="showPage('register-choice')">Cadastrar Empresa</button>
+      </div>
+      <div class="nav-actions">
+        <button class="btn btn-ghost btn-sm" onclick="showPage('login')">Entrar</button>
+        <button class="btn btn-primary btn-sm" onclick="showPage('register-choice')">Cadastrar Empresa</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════ HOME PAGE ═══════════════════════ -->
+<div id="page-home">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-glow2"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <div class="hero-eyebrow-dot"></div>
+          Marketplace Corporativo B2B · Brasil
+        </div>
+        <h1>Conecte sua empresa às <span class="highlight">oportunidades certas</span> na região</h1>
+        <p class="hero-sub">A plataforma que transforma empresas em oportunidades. Encontre parceiros, fornecedores e distribuidores estratégicos sem precisar sair da sua região.</p>
+        <div class="hero-actions">
+          <button class="btn btn-accent btn-xl" onclick="showPage('register-choice')">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+            Cadastrar Empresa Gratuitamente
+          </button>
+          <button class="btn btn-xl" style="background:rgba(255,255,255,0.1);color:#fff;border:1.5px solid rgba(255,255,255,0.25);" onclick="showPage('marketplace')">
+            Ver Empresas Cadastradas
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num">1.<span>2</span>K<span style="color:rgba(255,255,255,0.4);font-size:16px;font-weight:400;margin-left:2px;">+</span></div>
+            <div class="hero-stat-label">Empresas cadastradas</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num"><span>47</span></div>
+            <div class="hero-stat-label">Cidades atendidas</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">3.<span>8</span>K<span style="color:rgba(255,255,255,0.4);font-size:16px;font-weight:400;margin-left:2px;">+</span></div>
+            <div class="hero-stat-label">Conexões realizadas</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">R$<span>12</span>M</div>
+            <div class="hero-stat-label">Em negócios gerados</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Como funciona</div>
+        <h2 class="section-title">Simples, direto e eficiente</h2>
+        <p class="section-sub">Em três passos você já estará conectado às melhores oportunidades empresariais da sua região.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card fade-up">
+          <div class="step-num">1</div>
+          <h3>Cadastre sua empresa</h3>
+          <p>Preencha o perfil completo com o que você oferece e o que busca. Quanto mais completo, mais oportunidades você atrai.</p>
+        </div>
+        <div class="step-card fade-up fade-up-delay-1">
+          <div class="step-num">2</div>
+          <h3>Descubra oportunidades</h3>
+          <p>Explore o marketplace com filtros inteligentes por segmento, porte, região e tipo de parceria. Encontre exatamente quem você procura.</p>
+        </div>
+        <div class="step-card fade-up fade-up-delay-2">
+          <div class="step-num">3</div>
+          <h3>Conecte-se e negocie</h3>
+          <p>Inicie o contato diretamente pelo perfil da empresa. Solicite parcerias, envie propostas e feche negócios sem intermediários.</p>
+        </div>
+        <div class="step-card fade-up fade-up-delay-3">
+          <div class="step-num">4</div>
+          <h3>Expanda seus horizontes</h3>
+          <p>Acompanhe novas empresas que entram na plataforma e receba sugestões de parceiros com perfil compatível com o seu negócio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Companies -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Empresas em destaque</div>
+        <h2 class="section-title">Conheça quem já está no marketplace</h2>
+        <p class="section-sub">Empresas reais, oportunidades reais. Explore perfis de diferentes segmentos e encontre conexões estratégicas.</p>
+      </div>
+      <div class="featured-scroller" id="featured-cards"></div>
+      <div style="text-align:center;margin-top:40px;">
+        <button class="btn btn-primary btn-lg" onclick="showPage('marketplace')">
+          Ver todas as empresas
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Por que a plataforma</div>
+        <h2 class="section-title">Tudo que sua empresa precisa para crescer</h2>
+        <p class="section-sub">Uma plataforma pensada para a realidade das empresas regionais brasileiras.</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card fade-up">
+          <div class="benefit-icon" style="background:#CCFBF1;">
+            <svg fill="none" stroke="#0F766E" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </div>
+          <div>
+            <h4>Descoberta Inteligente</h4>
+            <p>Filtros por segmento, porte e localização para encontrar exatamente o parceiro que sua empresa precisa agora.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-up fade-up-delay-1">
+          <div class="benefit-icon" style="background:#FEF3C7;">
+            <svg fill="none" stroke="#D97706" stroke-width="1.8" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div>
+            <h4>Networking Estratégico</h4>
+            <p>Conecte-se com empresas complementares ao seu negócio e construa uma rede de parceiros de confiança na região.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-up fade-up-delay-2">
+          <div class="benefit-icon" style="background:#E0F2FE;">
+            <svg fill="none" stroke="#0369A1" stroke-width="1.8" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <div>
+            <h4>Oportunidades em Tempo Real</h4>
+            <p>Veja o que as empresas estão procurando agora: fornecedores, parceiros, prestadores de serviço e muito mais.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-up">
+          <div class="benefit-icon" style="background:#F0FDF4;">
+            <svg fill="none" stroke="#15803D" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h4>Perfis Verificados</h4>
+            <p>Empresas com CNPJ validado e informações completas para negociações seguras e transparentes.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-up fade-up-delay-1">
+          <div class="benefit-icon" style="background:#FDF4FF;">
+            <svg fill="none" stroke="#7E22CE" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <div>
+            <h4>Marketplace Profissional</h4>
+            <p>Interface de marketplace onde sua empresa é o produto. Apresentação profissional para atrair os parceiros certos.</p>
+          </div>
+        </div>
+        <div class="benefit-card fade-up fade-up-delay-2">
+          <div class="benefit-icon" style="background:#FFF1F2;">
+            <svg fill="none" stroke="#BE123C" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <h4>Foco Regional</h4>
+            <p>Plataforma voltada para fortalecer a economia local, aproximando empresas que sequer sabiam que existiam na mesma cidade.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Sua empresa está pronta para crescer?</h2>
+      <p>Junte-se a mais de 1.200 empresas que já descobriram oportunidades na plataforma.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+        <button class="btn btn-accent btn-xl" onclick="showPage('register-choice')">Cadastrar Minha Empresa</button>
+        <button class="btn btn-xl" style="background:rgba(255,255,255,0.1);color:#fff;border:1.5px solid rgba(255,255,255,0.25);" onclick="showPage('marketplace')">Explorar Marketplace</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <span class="logo-text" style="color:#fff;">Conecta<span style="color:var(--accent);">Regional</span></span>
+          </div>
+          <p>O marketplace corporativo que conecta empresas regionais às melhores oportunidades de parceria, negócio e crescimento.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Plataforma</h4>
+          <a href="#" onclick="showPage('marketplace');return false;">Marketplace</a>
+          <a href="#" onclick="showPage('register-choice');return false;">Cadastrar Empresa</a>
+          <a href="#">Como Funciona</a>
+          <a href="#">Planos</a>
+        </div>
+        <div class="footer-col">
+          <h4>Segmentos</h4>
+          <a href="#">Tecnologia</a>
+          <a href="#">Agronegócio</a>
+          <a href="#">Logística</a>
+          <a href="#">Indústria</a>
+          <a href="#">Serviços</a>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <a href="#">Sobre Nós</a>
+          <a href="#">Casos de Sucesso</a>
+          <a href="#">Imprensa</a>
+          <a href="#">Contato</a>
+          <a href="#">Privacidade</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Conecta Regional · Todos os direitos reservados</p>
+        <div class="footer-tagline">Feito com <span>♥</span> para fortalecer a economia regional</div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ═══════════════════════ MARKETPLACE PAGE ═══════════════════════ -->
+<div id="page-marketplace">
+  <div class="marketplace-hero">
+    <div class="container">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+        <div>
+          <h1>Marketplace de Empresas</h1>
+          <p>Explore, filtre e conecte-se com empresas de toda a região</p>
+        </div>
+        <div style="min-width:380px;flex:1;max-width:520px;">
+          <div class="search-bar-wrap" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);">
+            <svg fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            <input id="search-input" placeholder="Buscar por empresa, segmento ou cidade..." style="color:#fff;" oninput="filterCompanies()" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="marketplace-layout">
+      <!-- Sidebar Filters -->
+      <aside class="sidebar">
+        <div class="filters-wrap">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+            <h3 style="font-size:15px;">Filtros</h3>
+            <button class="btn btn-ghost btn-sm" style="font-size:12px;padding:4px 10px;" onclick="clearFilters()">Limpar tudo</button>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-label">Estado</div>
+            <select class="filter-select" id="filter-state" onchange="filterCompanies()">
+              <option value="">Todos os estados</option>
+              <option>Pernambuco</option>
+              <option>Bahia</option>
+              <option>Ceará</option>
+              <option>Minas Gerais</option>
+              <option>São Paulo</option>
+              <option>Paraná</option>
+              <option>Rio de Janeiro</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-label">Segmento</div>
+            <select class="filter-select" id="filter-segment" onchange="filterCompanies()">
+              <option value="">Todos os segmentos</option>
+              <option>Tecnologia</option>
+              <option>Marketing</option>
+              <option>Logística</option>
+              <option>Construção Civil</option>
+              <option>Alimentação</option>
+              <option>Agronegócio</option>
+              <option>Educação</option>
+              <option>Consultoria</option>
+              <option>Saúde</option>
+              <option>Indústria</option>
+              <option>Energia</option>
+              <option>Turismo</option>
+              <option>Serviços Financeiros</option>
+              <option>Eventos</option>
+              <option>Comércio</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-label">Porte da Empresa</div>
+            <div class="filter-chips">
+              <div class="chip" onclick="toggleChip(this,'porte')" data-value="Microempresa">Microempresa</div>
+              <div class="chip" onclick="toggleChip(this,'porte')" data-value="Pequena">Pequena</div>
+              <div class="chip" onclick="toggleChip(this,'porte')" data-value="Média">Média</div>
+              <div class="chip" onclick="toggleChip(this,'porte')" data-value="Grande">Grande</div>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-label">Objetivo</div>
+            <div class="filter-chips">
+              <div class="chip" onclick="toggleChip(this,'objetivo')" data-value="fornecedor">Busca fornecedores</div>
+              <div class="chip" onclick="toggleChip(this,'objetivo')" data-value="parceiro">Busca parceiros</div>
+              <div class="chip" onclick="toggleChip(this,'objetivo')" data-value="distribuidor">Busca distribuidores</div>
+              <div class="chip" onclick="toggleChip(this,'objetivo')" data-value="servicos">Oferece serviços</div>
+              <div class="chip" onclick="toggleChip(this,'objetivo')" data-value="produtos">Oferece produtos</div>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-label">Região</div>
+            <select class="filter-select" id="filter-region" onchange="filterCompanies()">
+              <option value="">Todas as regiões</option>
+              <option>Nordeste</option>
+              <option>Sudeste</option>
+              <option>Sul</option>
+              <option>Norte</option>
+              <option>Centro-Oeste</option>
+            </select>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Company Grid -->
+      <main>
+        <div class="marketplace-header">
+          <div class="results-count"><strong id="results-num">15</strong> empresas encontradas</div>
+          <select class="sort-select" onchange="filterCompanies()">
+            <option>Relevância</option>
+            <option>Mais recentes</option>
+            <option>Nome A-Z</option>
+          </select>
+        </div>
+        <div class="companies-grid" id="companies-grid"></div>
+        <div id="no-results" class="empty-state hidden">
+          <div class="empty-state-icon">🔍</div>
+          <h3>Nenhuma empresa encontrada</h3>
+          <p>Tente ajustar os filtros para ver mais resultados.</p>
+        </div>
+      </main>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ PROFILE PAGE ═══════════════════════ -->
+<div id="page-profile">
+  <div class="profile-hero">
+    <div class="container">
+      <button class="btn btn-ghost btn-sm" style="color:rgba(255,255,255,0.65);margin-bottom:24px;" onclick="showPage('marketplace')">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        Voltar ao Marketplace
+      </button>
+      <div class="profile-hero-inner" id="profile-hero-inner"></div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="profile-layout">
+      <div class="profile-main" id="profile-main"></div>
+      <div class="profile-sidebar" id="profile-sidebar"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ NEW REGISTER PAGES ═══════════════════════ -->
+
+<!-- ═══════════════════════ REGISTER CHOICE PAGE ═══════════════════════ -->
+<div id="page-register-choice" style="padding-top: 68px; display: none; min-height: 100vh; background: var(--bg);">
+  <div class="container" style="max-width: 800px; padding: 60px 24px; text-align: center;">
+    <h1 style="font-size: 32px; margin-bottom: 12px;">Seja bem-vindo ao Conecta Regional</h1>
+    <p style="color: var(--text-secondary); margin-bottom: 40px; font-size: 16px;">Escolha como deseja se cadastrar na maior rede corporativa do Brasil.</p>
+    
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; text-align: left;">
+      <div class="card-box" style="padding: 32px; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.borderColor='var(--primary)'" onmouseout="this.style.borderColor='var(--border)'" onclick="showPage('register-perfil')">
+        <div style="width: 48px; height: 48px; background: var(--primary-light); color: var(--primary); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <h3 style="font-size: 18px; margin-bottom: 8px;">Criar Perfil Pessoal</h3>
+        <p style="font-size: 14px; color: var(--text-secondary); line-height: 1.5;">Para profissionais, gestores, diretores ou autônomos que desejam representar seu perfil e gerenciar conexões.</p>
+        <button class="btn btn-primary btn-sm" style="margin-top: 20px; width: 100%;">Cadastrar Perfil →</button>
+      </div>
+
+      <div class="card-box" style="padding: 32px; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.borderColor='var(--primary)'" onmouseout="this.style.borderColor='var(--border)'" onclick="showPage('register-empresa')">
+        <div style="width: 48px; height: 48px; background: var(--accent-light); color: var(--accent-dark); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+        </div>
+        <h3 style="font-size: 18px; margin-bottom: 8px;">Cadastrar Empresa</h3>
+        <p style="font-size: 14px; color: var(--text-secondary); line-height: 1.5;">Crie a página oficial da sua empresa, declare seus produtos/serviços e publique suas demandas na região.</p>
+        <button class="btn btn-accent btn-sm" style="margin-top: 20px; width: 100%;">Cadastrar Empresa →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════ REGISTER PERFIL PAGE ═══════════════════════ -->
+<div id="page-register-perfil" style="padding-top: 68px; display: none; min-height: 100vh; background: var(--bg);">
+  <main class="signup">
+    <aside class="brand-panel">
+      <div class="brand-content">
+        <div class="brand-eyebrow">Cadastro pessoal · 4 passos</div>
+        <h1 class="brand-title">Crie seu <em>perfil profissional</em> na rede.</h1>
+        <p class="brand-sub">Você é quem representa a empresa no Conecta Regional — dono, sócio, gestor comercial, diretor. Este perfil é seu ponto de entrada na rede.</p>
+        <ul class="benefits-list">
+          <li><div class="check-ico">✓</div><div><strong>Visibilidade profissional</strong><small style="display:block;color:rgba(255,255,255,0.7);font-size:12px;">Apareça para centenas de empresas da sua região</small></div></li>
+          <li><div class="check-ico">✓</div><div><strong>Conecte-se com decisores</strong><small style="display:block;color:rgba(255,255,255,0.7);font-size:12px;">Direto, sem intermediários corporativos</small></div></li>
+          <li><div class="check-ico">✓</div><div><strong>Gerencie sua empresa</strong><small style="display:block;color:rgba(255,255,255,0.7);font-size:12px;">Vincule o seu perfil à página da sua empresa com facilidade</small></div></li>
+        </ul>
+      </div>
+      <div class="brand-foot"><span>Voltar para as opções? </span><a onclick="showPage('register-choice')">Clique aqui</a></div>
+    </aside>
+    <section class="form-panel">
+      <div class="form-inner">
+        <div class="progress-wrap">
+          <div class="progress-meta"><div class="progress-label">Passo <strong id="cpStepNum">1</strong> de 4 — <span id="cpStepName">Sua conta</span></div></div>
+          <div class="progress-track"><div class="progress-fill" id="cpProgressFill" style="width:25%"></div></div>
+        </div>
+        <form onsubmit="return false">
+          <!-- STEP 1 -->
+          <div class="step-item active" data-cp-step="1">
+            <div class="step-head"><h2 class="step-title">Crie sua conta pessoal</h2><p class="step-desc">Use seu e-mail profissional. É com ele que outras empresas vão te encontrar.</p></div>
+            <div class="field"><label>Nome completo <span class="req">*</span></label><input type="text" class="form-input" placeholder="Maria Silva Souza" style="width:100%;" required></div>
+            <div class="field"><label>E-mail profissional <span class="req">*</span></label><input type="email" class="form-input" placeholder="maria@suaempresa.com.br" style="width:100%;" required id="cpEmailField" oninput="cpCheckEmail()"><div class="helper" id="cpEmailHelper">Use e-mail corporativo se possível.</div></div>
+            <div class="field-row">
+              <div class="field"><label>Senha <span class="req">*</span></label><input type="password" class="form-input" placeholder="••••••••" style="width:100%;" required id="cpPwdField" oninput="cpCheckPwd()"><div class="pwd-strength"><div class="pwd-bars"><div class="pwd-bar"></div><div class="pwd-bar"></div><div class="pwd-bar"></div><div class="pwd-bar"></div></div><div class="pwd-label" id="cpPwdLabel">—</div></div></div>
+              <div class="field"><label>Confirmar senha <span class="req">*</span></label><input type="password" class="form-input" placeholder="••••••••" style="width:100%;" required></div>
+            </div>
+          </div>
+          <!-- STEP 2 -->
+          <div class="step-item" data-cp-step="2">
+            <div class="step-head"><h2 class="step-title">Onde você atua</h2><p class="step-desc">Sua localização ajuda a definir quais empresas da sua região aparecem primeiro.</p></div>
+            <div class="field-row">
+              <div class="field"><label>Estado <span class="req">*</span></label>
+                <select class="form-select" style="width:100%;" required>
+                  <option value="">Selecione</option><option>Pernambuco</option><option>Bahia</option><option>Ceará</option><option>Paraíba</option><option>Minas Gerais</option><option>São Paulo</option><option>Rio de Janeiro</option>
+                </select>
+              </div>
+              <div class="field"><label>Cidade <span class="req">*</span></label><input type="text" class="form-input" placeholder="Nome da cidade" style="width:100%;" required></div>
+            </div>
+            <div class="field"><label>Cargo / função <span class="req">*</span></label><input type="text" class="form-input" placeholder="Ex: Diretora comercial, Sócio-fundador" style="width:100%;" required></div>
+            <div class="field"><label>Área de atuação</label>
+              <select class="form-select" style="width:100%;"><option>Comercial / Vendas</option><option>Diretoria / C-Level</option><option>Operações / Produção</option><option>Marketing / Comunicação</option><option>Financeiro</option></select>
+            </div>
+          </div>
+          <!-- STEP 3 -->
+          <div class="step-item" data-cp-step="3">
+            <div class="step-head"><h2 class="step-title">Seu perfil público</h2><p class="step-desc">Perfil completo com bio profissional recebe muito mais conexões.</p></div>
+            <div class="field"><label>Bio profissional <span class="req">*</span></label><textarea class="form-textarea" rows="4" placeholder="Quem você é, o que faz e no que pode ajudar..." style="width:100%;"></textarea></div>
+            <div class="field-row">
+              <div class="field"><label>LinkedIn pessoal</label><input type="text" class="form-input" placeholder="linkedin.com/in/seu-nome" style="width:100%;"></div>
+              <div class="field"><label>Site / Portfólio</label><input type="url" class="form-input" placeholder="https://seusite.com.br" style="width:100%;"></div>
+            </div>
+          </div>
+          <!-- STEP 4 -->
+          <div class="step-item" data-cp-step="4">
+            <div class="step-head"><h2 class="step-title">Vincule sua empresa</h2><p class="step-desc">Conecte seu perfil pessoal à página da empresa que você representa.</p></div>
+            <div class="field"><label>Buscar empresa cadastrada</label>
+              <div class="company-picker-wrap">
+                <input type="text" class="form-input" placeholder="Busque pelo nome da empresa..." style="width:100%;" id="cpCompanySearch" oninput="cpFilterCompanies()">
+                <div class="company-drop-results" id="cpCompanyResults">
+                  <div class="company-drop-item" onclick="cpSelectCompany('NordTech Sistemas')"><strong>NordTech Sistemas</strong> <span style="font-size:12px;color:var(--text-muted);">· Recife/PE</span></div>
+                  <div class="company-drop-item" onclick="cpSelectCompany('Agro Norte Sementes')"><strong>Agro Norte Sementes</strong> <span style="font-size:12px;color:var(--text-muted);">· Petrolina/PE</span></div>
+                  <div class="company-drop-item" onclick="cpSelectCompany('Rota Expressa Logística')"><strong>Rota Expressa Logística</strong> <span style="font-size:12px;color:var(--text-muted);">· Caruaru/PE</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="field"><label>Seu papel oficial na empresa <span class="req">*</span></label>
+              <select class="form-select" style="width:100%;" required><option>Sócio(a) / Fundador(a)</option><option>CEO / Diretor(a)</option><option>Gerente / Coordenador</option><option>Consultor / Representante</option></select>
+            </div>
+            <div class="field" style="margin-top:20px;">
+              <div class="toggle-item-row"><div class="toggle-text"><strong>Mostrar meu perfil publicamente</strong></div><div class="toggle-switch on" onclick="this.classList.toggle('on')"></div></div>
+            </div>
+          </div>
+          
+          <!-- SUCCESS SCREEN -->
+          <div class="success-screen" id="cpSuccess">
+            <div class="success-icon-circle">✓</div>
+            <h2 class="step-title" style="font-size:26px;">Bem-vindo à rede! 🎉</h2>
+            <p>Seu perfil pessoal foi criado com sucesso. Agora você pode se conectar com centenas de parceiros regionais estratégicos.</p>
+            <button class="btn btn-primary" onclick="showPage('marketplace')" style="margin-top:20px;">Ir para o Marketplace</button>
+          </div>
+        </form>
+        
+        <nav class="form-navigation" id="cpFormNav">
+          <button type="button" class="btn btn-secondary btn-sm" id="cpBackBtn" onclick="cpPrev()" style="visibility:hidden;">Voltar</button>
+          <button type="button" class="btn btn-primary btn-sm" id="cpNextBtn" onclick="cpNext()">Continuar</button>
+        </nav>
+      </div>
+    </section>
+  </main>
+</div>
+
+
+<!-- ═══════════════════════ REGISTER EMPRESA PAGE ═══════════════════════ -->
+<div id="page-register-empresa" style="padding-top: 68px; display: none; min-height: 100vh; background: var(--bg);">
+  <main class="signup">
+    <aside class="brand-panel" style="background: linear-gradient(135deg, var(--secondary) 0%, #0F172A 100%);">
+      <div class="brand-content">
+        <div class="brand-eyebrow">Cadastro empresarial · 6 passos</div>
+        <h1 class="brand-title">Sua empresa na maior rede B2B.</h1>
+        <p class="brand-sub">Em 6 passos simples — menos de 12 minutos — sua empresa passa a fazer parte do marketplace, com visibilidade e matches qualificados.</p>
+        <ul class="benefits-list">
+          <li><div class="check-ico" style="color:var(--accent);">✓</div><div><strong>Matches Inteligentes</strong><small style="display:block;color:rgba(255,255,255,0.7);font-size:12px;">Algoritmo cruza suas ofertas e demandas na região</small></div></li>
+          <li><div class="check-ico" style="color:var(--accent);">✓</div><div><strong>Perfil Corporativo Verificado</strong><small style="display:block;color:rgba(255,255,255,0.7);font-size:12px;">Gere credibilidade e atraia grandes parcerias comerciais</small></div></li>
+        </ul>
+      </div>
+      <div class="brand-foot"><span>Voltar para as opções? </span><a onclick="showPage('register-choice')">Clique aqui</a></div>
+    </aside>
+    <section class="form-panel">
+      <div class="form-inner">
+        <div class="progress-wrap">
+          <div class="progress-meta"><div class="progress-label">Passo <strong id="ceStepNum">1</strong> de 6 — <span id="ceStepName">Dados básicos</span></div></div>
+          <div class="progress-track"><div class="progress-fill" id="ceProgressFill" style="width:16.6%"></div></div>
+        </div>
+        <form onsubmit="return false">
+          <!-- STEP 1 -->
+          <div class="step-item active" data-ce-step="1">
+            <div class="step-head"><h2 class="step-title">Dados básicos da empresa</h2><p class="step-desc">Insira as informações de identificação da sua empresa no marketplace.</p></div>
+            <div class="field-row">
+              <div class="field"><label>Razão Social <span class="req">*</span></label><input type="text" class="form-input" placeholder="Empresa Exemplo LTDA" style="width:100%;" required></div>
+              <div class="field"><label>Nome Fantasia <span class="req">*</span></label><input type="text" class="form-input" placeholder="Nome Comercial" style="width:100%;" required></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label>CNPJ <span class="req">*</span></label><input type="text" class="form-input" placeholder="00.000.000/0001-00" style="width:100%;" required></div>
+              <div class="field"><label>Ano de Fundação</label><input type="number" class="form-input" placeholder="Ex: 2018" style="width:100%;"></div>
+            </div>
+            <div class="field"><label>Segmento Principal <span class="req">*</span></label>
+              <select class="form-select" style="width:100%;" required><option value="">Selecione o segmento</option><option>Tecnologia</option><option>Marketing</option><option>Logística</option><option>Construção Civil</option><option>Alimentação</option><option>Agronegócio</option></select>
+            </div>
+          </div>
+          <!-- STEP 2 -->
+          <div class="step-item" data-ce-step="2">
+            <div class="step-head"><h2 class="step-title">Onde sua empresa está instalada</h2><p class="step-desc">A localização geográfica exata potencializa as conexões de proximidade regional.</p></div>
+            <div class="field-row">
+              <div class="field"><label>Estado <span class="req">*</span></label>
+                <select class="form-select" style="width:100%;" required><option>Pernambuco</option><option>Bahia</option><option>Ceará</option><option>São Paulo</option></select>
+              </div>
+              <div class="field"><label>Cidade <span class="req">*</span></label><input type="text" class="form-input" placeholder="Nome da cidade" style="width:100%;" required></div>
+            </div>
+            <div class="field"><label>Endereço Completo</label><input type="text" class="form-input" placeholder="Rua, número, bairro" style="width:100%;"></div>
+          </div>
+          <!-- STEP 3 -->
+          <div class="step-item" data-ce-step="3">
+            <div class="step-head"><h2 class="step-title">Conte sobre o negócio</h2><p class="step-desc">Uma boa descrição institucional atrai muito mais parceiros comerciais de valor.</p></div>
+            <div class="field"><label>Sobre a Empresa <span class="req">*</span></label><textarea class="form-textarea" rows="4" placeholder="Descreva a história, diferenciais e foco de atuação do seu negócio..." style="width:100%;" required></textarea></div>
+            <div class="field-row">
+              <div class="field"><label>Número de Funcionários</label><select class="form-select" style="width:100%;"><option>1 a 9</option><option>10 a 49</option><option>50 a 99</option><option>100+</option></select></div>
+              <div class="field"><label>Porte da Empresa</label><select class="form-select" style="width:100%;"><option>Microempresa</option><option>Pequena</option><option>Média</option><option>Grande</option></select></div>
+            </div>
+          </div>
+          <!-- STEP 4 -->
+          <div class="step-item" data-ce-step="4">
+            <div class="step-head"><h2 class="step-title">O que sua empresa oferece</h2><p class="step-desc">Liste as principais soluções, produtos ou serviços que você disponibiliza para a rede.</p></div>
+            <div id="offerListCad">
+              <div class="list-item-box">
+                <div class="field"><label>Título da Oferta Principal</label><input type="text" class="form-input" placeholder="Ex: Desenvolvimento de software customizado" style="width:100%;"></div>
+                <div class="field"><label>Descrição curta da oferta</label><textarea class="form-textarea" rows="2" placeholder="Detalhes técnicos, diferenciais..." style="width:100%;"></textarea></div>
+              </div>
+            </div>
+            <button type="button" class="list-add-btn" onclick="addListItemCad('offer')">+ Adicionar outra oferta</button>
+          </div>
+          <!-- STEP 5 -->
+          <div class="step-item" data-ce-step="5">
+            <div class="step-head"><h2 class="step-title">O que sua empresa busca no mercado</h2><p class="step-desc">Declare suas demandas: fornecedores necessários, distribuidores ou parceiros de tecnologia.</p></div>
+            <div id="demandListCad">
+              <div class="list-item-box">
+                <div class="field"><label>O que você busca atualmente?</label><input type="text" class="form-input" placeholder="Ex: Fornecedor de embalagens sustentáveis" style="width:100%;"></div>
+                <div class="field"><label>Detalhes da demanda</label><textarea class="form-textarea" rows="2" placeholder="Especificações, frequência de compra..." style="width:100%;"></textarea></div>
+              </div>
+            </div>
+            <button type="button" class="list-add-btn" onclick="addListItemCad('demand')">+ Adicionar outra busca</button>
+          </div>
+          <!-- STEP 6 -->
+          <div class="step-item" data-ce-step="6">
+            <div class="step-head"><h2 class="step-title">Contato corporativo oficial</h2><p class="step-desc">Defina os canais pelos quais os leads e parceiros do marketplace falarão com sua empresa.</p></div>
+            <div class="field-row">
+              <div class="field"><label>E-mail Corporativo <span class="req">*</span></label><input type="email" class="form-input" placeholder="contato@empresa.com.br" style="width:100%;" required></div>
+              <div class="field"><label>Telefone / WhatsApp <span class="req">*</span></label><input type="tel" class="form-input" placeholder="(00) 00000-0000" style="width:100%;" required></div>
+            </div>
+            <div class="field"><label>Site Institucional</label><input type="url" class="form-input" placeholder="https://www.empresa.com.br" style="width:100%;"></div>
+          </div>
+          
+          <!-- SUCCESS SCREEN -->
+          <div class="success-screen" id="ceSuccess">
+            <div class="success-icon-circle" style="background: var(--primary-light); color: var(--primary);">✓</div>
+            <h2 class="step-title" style="font-size:26px;">Sua empresa está cadastrada! 🎉</h2>
+            <p>A página da sua empresa foi inserida no marketplace. Nosso algoritmo já começou a analisar sua compatibilidade para gerar matches relevantes em breve.</p>
+            <button class="btn btn-primary" onclick="showPage('marketplace')" style="margin-top:20px;">Explorar Empresas</button>
+          </div>
+        </form>
+        
+        <nav class="form-navigation" id="ceFormNav">
+          <button type="button" class="btn btn-secondary btn-sm" id="ceBackBtn" onclick="cePrev()" style="visibility:hidden;">Voltar</button>
+          <button type="button" class="btn btn-primary btn-sm" id="ceNextBtn" onclick="ceNext()">Continuar</button>
+        </nav>
+      </div>
+    </section>
+  </main>
+</div>
+
+
+<!-- ═══════════════════════ LOGIN PAGE ═══════════════════════ -->
+<div id="page-login">
+  <div class="login-wrap">
+    <div class="login-bg-pattern"></div>
+    <div class="login-card">
+      <div class="login-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <span class="logo-text">Conecta<span>Regional</span></span>
+      </div>
+      <h2 class="login-title">Acesse sua conta</h2>
+      <p class="login-sub">Entre com o e-mail e senha cadastrados para acessar o marketplace.</p>
+
+      <div style="display:flex;flex-direction:column;gap:16px;">
+        <div class="form-group">
+          <label class="form-label">E-mail corporativo <span style="color:var(--primary);">*</span></label>
+          <input class="form-input" type="email" id="login-email" placeholder="contato@suaempresa.com.br" style="width:100%;">
+        </div>
+        <div class="form-group">
+          <label class="form-label" style="display:flex;align-items:center;justify-content:space-between;">
+            Senha <span style="font-weight:400;font-size:12px;color:var(--primary);cursor:pointer;" onclick="showToast('Recuperação de senha em breve!')">Esqueceu a senha?</span>
+          </label>
+          <div style="position:relative;">
+            <input class="form-input" type="password" id="login-senha" placeholder="Digite sua senha" style="width:100%;padding-right:44px;">
+            <button onclick="toggleSenhaVisLogin()" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);background:none;border:none;cursor:pointer;color:var(--text-muted);padding:0;display:flex;align-items:center;" title="Mostrar/ocultar senha">
+              <svg id="eye-icon-login" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+        </div>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;padding:13px;" onclick="fazerLogin()">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+          Entrar na plataforma
+        </button>
+      </div>
+
+      <div class="login-divider"></div>
+      <p class="login-footer-text">
+        Ainda não tem cadastro?
+        <a onclick="showPage('register-choice')">Cadastre sua empresa gratuitamente →</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <div class="toast-icon">
+    <svg width="12" height="12" fill="none" stroke="#fff" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+  </div>
+  <span id="toast-msg">Ação realizada com sucesso!</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
